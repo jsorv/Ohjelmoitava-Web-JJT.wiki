@@ -60,7 +60,7 @@ A really short version of an overview for the RESTful Web API could be:
 
 ---
 
-:pencil2: *Write your description here*
+The main idea of our API is to provide a service to store and receive weather data. The API would receive and store weather station data, which would be then accessable to a clien. The data in question would be for example current weather, weather forecast or historical weather data. The client could for example be an app where you could get information about the weather.
 
 ---
 
