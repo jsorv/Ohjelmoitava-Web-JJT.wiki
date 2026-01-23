@@ -6,6 +6,6 @@
 |Author 3 name|          |                   
 |Author 4 name|          |                               
 |Evaluation mode |       |
-|API repo|               |
-|Client Repo|            |
-|Auxiliary service repo| |                
+|API repo| [API](https://github.com/jsorv/Ohjelmoitava-Web-JJT/tree/main/API) |
+|Client Repo| [Client](https://github.com/jsorv/Ohjelmoitava-Web-JJT/tree/main/Client) |
+|Auxiliary service repo| [AuxiliaryService](https://github.com/jsorv/Ohjelmoitava-Web-JJT/tree/main/AuxiliaryService) |               
