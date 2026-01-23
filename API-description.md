@@ -131,7 +131,11 @@ The purpose of this task is to get more familiar with what an API is. This will 
 
 
 
-:pencil2: *Write your text here*
+[**OpenWeather API**](https://openweathermap.org/api) 
+
+OpenWeather provides detailed forecasts, historical data, current conditions, short-term and annual weather data, and forecasted weather data. The OpenWeather API can be classified as a REST-based API because it uses the HTTP protocol and uses the GET method to retrieve resources. Weather data is available in JSON, XML, or HTML format.
+
+A common example is a simple weather web application that displays current weather information and forecasts for a given location. The user can provide location information as geographic coordinates or a city name. Based on this input, the client sends an HTTP request to the OpenWeather API to retrieve the weather data. The OpenWeather API responds, typically in JSON format, containing weather information such as temperature, wind speed, humidity, and a textual weather description. The client then parses this response and presents the relevant weather data to the user.
 
 ---
 
