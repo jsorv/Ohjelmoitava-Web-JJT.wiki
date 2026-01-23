@@ -95,7 +95,7 @@ For each location, the API contains a current weather report and a weather forec
 
 The reports contain the weather data, such as temperature, rain, fog, humidity, wind speed and cloud cover.
 
-<img width="424" height="165" alt="API concept" src="https://github.com/user-attachments/assets/35550c90-380b-46f6-adf8-850574ba5555" />
+<img width="442" height="314" alt="API concept 2" src="https://github.com/user-attachments/assets/39aaaa25-ade3-4d9c-8800-b26869fca03a" />
 
 ---
 
