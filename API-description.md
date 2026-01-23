@@ -89,7 +89,13 @@ This section is important because it outlines the concepts that you will later i
 
 ---
 
-:pencil2: *Write your text here and draw the diagram*
+The weather API provides weather information from several different geographical locations in the world.
+
+For each location, the API contains a current weather report and a weather forecast report.
+
+The reports contain the weather data, such as temperature, rain, fog, humidity, wind speed and cloud cover.
+
+<img width="424" height="165" alt="API concept" src="https://github.com/user-attachments/assets/35550c90-380b-46f6-adf8-850574ba5555" />
 
 ---
 
