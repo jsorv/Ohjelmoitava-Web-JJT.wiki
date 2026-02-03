@@ -77,14 +77,38 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 ---
 
-:pencil2: *The table can have the following structure*
+Table Location
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-||||||| 
-||||||| 
-||||||| 
+|location_id|int|Positive integer|Unique identifier|Primary key|-| 
+|name|string|Printable string|Name of location|||
+
+Table Weather Report
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|report_id|int|Positive integer|Unique identifier|Primary key|-|
+|location_id|int|exists in Location|Foreign key to Location|Foreign key|Location|
+|temperature|float|Real values|Current temperature (°C)|||
+|humidity|int|0-100|Humidity percentage|||
+|wind_speed|float|≥ 0|Wind speed (km/h)|||
+|cloud_cover|int|0-100|Cloud coverage percentage|||
+|rain|boolean|true/false|Rain presence|||
+|fog|boolean|true/false|Fog presence|||
+
+Table Weather Forecast
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|forecast_id|int|Positive integer|Unique identifier|Primary key|-|
+|location_id|int|exists in Location|Foreign key to Location|Foreign key|Location|
+|temperature|float|Real values|Predicted temperature (°C)|||
+|humidity|int|0-100|Predicted humidity percentage|||
+|wind_speed|float|≥ 0|Predicted wind speed (km/h)|||
+|cloud_cover|int|0-100|Predicted cloud coverage percentage|||
+|rain|boolean|true/false|Predicted rain presence|||
+|fog|boolean|true/false|Predicted fog presence|||
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
