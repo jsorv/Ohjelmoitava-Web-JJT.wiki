@@ -82,7 +82,6 @@ Table Location
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |location_id|int|Positive integer|Unique identifier|Primary key|-| 
-|name|string|Printable string|Name of location|||
 |country|string|Printable string|Name of location|||
 |city|string|Printable string|Name of location|||
 
@@ -90,8 +89,8 @@ Table Weather Report
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|report_id|int|Positive integer|Unique identifier|Primary key|-|
-|location_id|int|exists in Location|Foreign key to Location|Foreign key|Location|
+|location_id|int|exists in Location, not null|Foreign key to Location, composite primary key|Foreign key|Location|
+|report_time|datetime|not null|composite primary key|||
 |temperature|float|Real values|Current temperature (°C)|||
 |humidity|int|0-100|Humidity percentage|||
 |wind_speed|float|≥ 0|Wind speed (km/h)|||
