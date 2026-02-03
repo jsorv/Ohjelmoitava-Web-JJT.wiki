@@ -98,7 +98,7 @@ Table Weather Report
 |rain|boolean|true/false|Rain presence|||
 |fog|boolean|true/false|Fog presence|||
 
-Table Weather Forecast
+Table Weather Forecast **(Maybe not needed???)**
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
