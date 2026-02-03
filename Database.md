@@ -110,7 +110,7 @@ Table Weather Forecast
 |rain|boolean|true/false|Predicted rain presence|||
 |fog|boolean|true/false|Predicted fog presence|||
 
-:pencil2: *Do not forget to include a diagram presenting the relations*
+<img width="969" height="759" alt="relations" src="https://github.com/user-attachments/assets/868356c5-5ac6-4cf1-b4ba-634b1ad59b18" />
 
 ---
 
