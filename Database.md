@@ -83,6 +83,8 @@ Table Location
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |location_id|int|Positive integer|Unique identifier|Primary key|-| 
 |name|string|Printable string|Name of location|||
+|country|string|Printable string|Name of location|||
+|city|string|Printable string|Name of location|||
 
 Table Weather Report
 
