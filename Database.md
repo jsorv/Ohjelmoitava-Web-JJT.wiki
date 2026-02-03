@@ -89,9 +89,9 @@ Table Weather Report
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|location_id|int|exists in Location, not null|Foreign key to Location, composite primary key|Foreign key|Location|
-|report_time|datetime|not null|composite primary key|||
-|temperature|float|Real values|Current temperature (°C)|||
+|location_id|int|exists in Location, not null|Foreign key to Location|Foreign key, Composite Primary Key|Location|
+|report_time|datetime|not null| The date time of the item |Composite Primary Key||
+|temperature|float|Real values|Temperature (°C)|||
 |humidity|int|0-100|Humidity percentage|||
 |wind_speed|float|≥ 0|Wind speed (km/h)|||
 |cloud_cover|int|0-100|Cloud coverage percentage|||
