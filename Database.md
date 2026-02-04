@@ -81,16 +81,30 @@ Table Location
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|location_id|int|Positive integer|Unique identifier|Primary key|-| 
+|location_id|int|Positive integer|Unique identifier|Primary key|| 
 |country|string|Printable string|Name of location|||
 |city|string|Printable string|Name of location|||
+|latitude|float|−90.0 to 90.0|Geographic latitude|||
+|longitude|float|-180.0 to 180.0|Geographic longitude|||
 
-Table Weather Report
-
+Table WeatherReports
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|location_id|int|exists in Location, not null|Foreign key to Location|Foreign key, Composite Primary Key|Location|
-|report_time|datetime|not null| The date time of the item |Composite Primary Key||
+|weatherreports_id|int|Positive integer|Unique identifier|Primary key|| 
+|location_id|int|exists in Location, not null|Foreign key to Location|Foreign key|Location|
+
+Table WeatherForecasts
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|forecasts_id|int|Positive integer|Unique identifier|Primary key|| 
+|location_id|int|exists in Location, not null|Foreign key to Location|Foreign key|Location|
+
+Table ReportEntry
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|entry_id|int|Positive integer|Unique identifier|Primary key|| 
+|weatherreports_id|int|exists in WeatherReports, not null|Foreign key to Reports|Foreign key|WeatherReports|
+|report_time|datetime|not null| The date time of the item |||
 |temperature|float|Real values|Temperature (°C)|||
 |humidity|int|0-100|Humidity percentage|||
 |wind_speed|float|≥ 0|Wind speed (km/h)|||
@@ -98,20 +112,19 @@ Table Weather Report
 |rain|boolean|true/false|Rain presence|||
 |fog|boolean|true/false|Fog presence|||
 
-Table Weather Forecast **(Maybe not needed???)**
-
+Table ForecastEntry
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|forecast_id|int|Positive integer|Unique identifier|Primary key|-|
-|location_id|int|exists in Location|Foreign key to Location|Foreign key|Location|
-|temperature|float|Real values|Predicted temperature (°C)|||
-|humidity|int|0-100|Predicted humidity percentage|||
-|wind_speed|float|≥ 0|Predicted wind speed (km/h)|||
-|cloud_cover|int|0-100|Predicted cloud coverage percentage|||
-|rain|boolean|true/false|Predicted rain presence|||
-|fog|boolean|true/false|Predicted fog presence|||
-
-<img width="969" height="759" alt="relations" src="https://github.com/user-attachments/assets/868356c5-5ac6-4cf1-b4ba-634b1ad59b18" />
+|entry_id|int|Positive integer|Unique identifier|Primary key|| 
+|forecasts_id|int|exists in Forecasts, not null|Foreign key to Forecasts|Foreign key|WeatherForecasts|
+|report_time|datetime|not null| The date time of the item |||
+|forecast_time|datetime|not null| The date time of the forecast |||
+|temperature|float|Real values|Temperature (°C)|||
+|humidity|int|0-100|Humidity percentage|||
+|wind_speed|float|≥ 0|Wind speed (km/h)|||
+|cloud_cover|int|0-100|Cloud coverage percentage|||
+|rain|boolean|true/false|Rain presence|||
+|fog|boolean|true/false|Fog presence|||
 
 ---
 
