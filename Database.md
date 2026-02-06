@@ -77,7 +77,8 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 ---
 
-Table Location
+### Table Location
+
 Contains all the locations from which weather data can be requested.
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
@@ -88,7 +89,8 @@ Contains all the locations from which weather data can be requested.
 |latitude|float|−90.0 to 90.0|Geographic latitude|||
 |longitude|float|-180.0 to 180.0|Geographic longitude|||
 
-Table WeatherReport
+### Table WeatherReport
+
 Contains all the weather data for a particular timestamp. Can be current/historical data or forecast.
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
