@@ -91,7 +91,7 @@ Table WeatherReport
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|entry_id|int|Positive integer|Unique identifier|Primary key|| 
+|report_id|int|Positive integer|Unique identifier|Primary key|| 
 |location_id|int|exists in Location, not null|Foreign key to Location|Foreign key|Location|
 |entry_type|enum|{report, forecast}, not null| Current/historical report or future forecast|||
 |report_time|datetime|not null|Time when data was recorded|||
@@ -102,6 +102,11 @@ Table WeatherReport
 |cloud_cover|int|0-100|Cloud coverage percentage|||
 |rain|boolean|true/false|Rain presence|||
 |fog|boolean|true/false|Fog presence|||
+
+
+
+<img width="1238" height="616" alt="kuva" src="https://github.com/user-attachments/assets/5200d9e7-a604-4865-b941-00d2d6447e11" />
+
 
 ---
 
