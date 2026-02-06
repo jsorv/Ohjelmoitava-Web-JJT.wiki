@@ -157,8 +157,8 @@ A common example is a simple weather web application that displays current weath
 # Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
+|Overview|All|1h?| 
+|Main concepts|Teemu|| 
+|API consumers|Jaakko|2h| 
+|Related work|Jenna|| 
 |||| 
