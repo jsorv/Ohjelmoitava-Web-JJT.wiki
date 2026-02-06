@@ -87,38 +87,15 @@ Table Location
 |latitude|float|−90.0 to 90.0|Geographic latitude|||
 |longitude|float|-180.0 to 180.0|Geographic longitude|||
 
-Table WeatherReports
-|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
-|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|weatherreports_id|int|Positive integer|Unique identifier|Primary key|| 
-|location_id|int|exists in Location, not null|Foreign key to Location|Foreign key|Location|
+Table WeatherReport
 
-Table WeatherForecasts
-|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
-|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|forecasts_id|int|Positive integer|Unique identifier|Primary key|| 
-|location_id|int|exists in Location, not null|Foreign key to Location|Foreign key|Location|
-
-Table ReportEntry
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |entry_id|int|Positive integer|Unique identifier|Primary key|| 
-|weatherreports_id|int|exists in WeatherReports, not null|Foreign key to Reports|Foreign key|WeatherReports|
-|report_time|datetime|not null| The date time of the item |||
-|temperature|float|Real values|Temperature (°C)|||
-|humidity|int|0-100|Humidity percentage|||
-|wind_speed|float|≥ 0|Wind speed (km/h)|||
-|cloud_cover|int|0-100|Cloud coverage percentage|||
-|rain|boolean|true/false|Rain presence|||
-|fog|boolean|true/false|Fog presence|||
-
-Table ForecastEntry
-|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
-|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|entry_id|int|Positive integer|Unique identifier|Primary key|| 
-|forecasts_id|int|exists in Forecasts, not null|Foreign key to Forecasts|Foreign key|WeatherForecasts|
-|report_time|datetime|not null| The date time of the item |||
-|forecast_time|datetime|not null| The date time of the forecast |||
+|location_id|int|exists in Location, not null|Foreign key to Location|Foreign key|Location|
+|entry_type|enum|{report, forecast}, not null| Current/historical report or future forecast|||
+|report_time|datetime|not null|Time when data was recorded|||
+|forecast_time|datetime|nullable|Time being forecasted (only for forecasts)|Nullable||
 |temperature|float|Real values|Temperature (°C)|||
 |humidity|int|0-100|Humidity percentage|||
 |wind_speed|float|≥ 0|Wind speed (km/h)|||
