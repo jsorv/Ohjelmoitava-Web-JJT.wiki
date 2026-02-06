@@ -2,7 +2,7 @@
 |:--------------------------------------: |:----                      
 |**Project title** | WeatherRadar |                       
 |Author 1 name| Jaakko Hietikko |                 
-|Author 2 name|          |                
+|Author 2 name| Teemu Kulojärvi |                
 |Author 3 name|          |                   
 |Author 4 name|          |                               
 |Evaluation mode |       |
