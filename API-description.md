@@ -158,7 +158,7 @@ A common example is a simple weather web application that displays current weath
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Overview|All|1h?| 
-|Main concepts|Teemu|| 
+|Main concepts|Teemu|2h| 
 |API consumers|Jaakko|1,5h| 
 |Related work|Jenna|| 
 |||| 
