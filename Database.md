@@ -151,16 +151,17 @@ Contains all the weather data for a particular timestamp. Can be current/histori
 # Use of AI
 
 ---
-
-:pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
+Jaakko: 
+Used github copilot to plan and format the README structure. With "Help me with the README" prompt inside a README file that had a TODOn for the README specifications above. Prompt result was modified heavily. 
+Used prompt "Help me populate the database" to get started with the populating script. Deleted an unneeded id check and added more items to the list.
 
 ---
 
 # Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
+|DB init/populate|Jaakko|3h| 
+|Requirements/README|Jaakko|0.5h| 
 |||| 
 |||| 
 |||| 
