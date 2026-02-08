@@ -164,5 +164,6 @@ Used prompt "Help me populate the database" to get started with the populating s
 |DB init/populate|Jaakko|3h| 
 |Requirements/README|Jaakko|0.5h| 
 |||| 
-|||| 
-|||| 
+|Database design|Teemu|7h| 
+|DB models|Teemu|3h|
+||||
