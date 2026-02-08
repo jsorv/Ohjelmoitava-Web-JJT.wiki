@@ -160,6 +160,7 @@ Used prompt "Help me populate the database" to get started with the populating s
 # Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
+|Subject research|Jaakko|2h|
 |DB init/populate|Jaakko|3h| 
 |Requirements/README|Jaakko|0.5h| 
 |||| 
