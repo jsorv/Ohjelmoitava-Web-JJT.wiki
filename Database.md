@@ -155,6 +155,9 @@ Jaakko:
 Used github copilot to plan and format the README structure. With "Help me with the README" prompt inside a README file that had a TODOn for the README specifications above. Prompt result was modified heavily. 
 Used prompt "Help me populate the database" to get started with the populating script. Deleted an unneeded id check and added more items to the list.
 
+Jenna:
+I asked chatGPT if there was anything important missing from the code (models.py), and it gave me an idea to prevent duplicates (country + city).
+
 ---
 
 # Resources allocation 
@@ -167,3 +170,4 @@ Used prompt "Help me populate the database" to get started with the populating s
 |Database design|Teemu|7h| 
 |DB models|Teemu|3h|
 ||||
+|Database and README additions and minor fixes |Jenna|3h|
