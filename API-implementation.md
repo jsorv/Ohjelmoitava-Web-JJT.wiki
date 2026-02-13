@@ -54,11 +54,14 @@ A list of all resourcess. Each resource should include its URL, a short descript
 
 :pencil2: *List your resources here. You can use the table below for listing resources. You can also list unimplemented resources if you think they are worth mentioning*
 
-|  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
-|:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|Resource Name 1       |              |                      |                      |             |
-|Resource Name 2       |              |                      |                      |             |
-
+|  Resource name       | Resource url       | Resource description  | Supported Methods  | Implemented |
+|:------------------:|:--------------------:|:---------------------:|:------------------:|:-----------:|
+|Locations           |api/locations/ |Collection of locations|     GET, POST      |     No      |
+|LocationItem        |api/locations/location, api/forecasts/forecast/location, api/reports/report/location|Location information   |  GET, PUT, DELETE  |     No      |
+|WeatherForecasts    |api/forecasts/, api/locations/location/forecasts/|Collection of forecasts|     GET, POST      |     No      |
+|WeatherForecastItem |api/forecasts/forecast, api/locations/location/forecasts/forecast|Forecast information   |  GET, PUT, DELETE  |     No      |
+|WeatherReport       |api/reports/, api/locations/location/reports/|Collection of reports  |     GET, POST      |     No      |
+|WeatherReportItem   |api/reports/report, api/locations/location/report|Report information     |    GET, DELETE     |     No      |
 ---
 
 ## Basic implementation
