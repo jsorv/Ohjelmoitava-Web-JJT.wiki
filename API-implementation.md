@@ -250,7 +250,7 @@ Explain your authentication scheme here. Describe the authentication requirement
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |||| 
-|||| 
+|Making basic API structure|Teemu|4h| 
 |||| 
 |||| 
 
