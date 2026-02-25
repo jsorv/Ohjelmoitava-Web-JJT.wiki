@@ -251,7 +251,7 @@ Explain your authentication scheme here. Describe the authentication requirement
 |:------: |:----------:|:----------------:|
 |||| 
 |Making basic API structure|Teemu|4h| 
-|||| 
+|location.py|Teemu|1h| 
 |||| 
 
 
