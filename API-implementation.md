@@ -251,7 +251,7 @@ Explain your authentication scheme here. Describe the authentication requirement
 |:------: |:----------:|:----------------:|
 |||| 
 |Making basic API structure|Teemu|4h| 
-|Location resource|Teemu|4h| 
+|Location resource implementation and tests|Teemu|8h| 
 |||| 
 
 
