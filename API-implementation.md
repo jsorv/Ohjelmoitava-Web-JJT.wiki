@@ -56,12 +56,12 @@ A list of all resourcess. Each resource should include its URL, a short descript
 
 |  Resource name       | Resource url       | Resource description  | Supported Methods  | Implemented |
 |:------------------:|:--------------------:|:---------------------:|:------------------:|:-----------:|
-|Locations           |api/locations/ |Collection of locations|     GET, POST      |     No      |
-|LocationItem        |api/locations/location, api/forecasts/forecast/location, api/reports/report/location|Location information   |  GET, PUT, DELETE  |     No      |
-|WeatherForecasts    |api/forecasts/, api/locations/location/forecasts/|Collection of forecasts|     GET, POST      |     No      |
-|WeatherForecastItem |api/forecasts/forecast, api/locations/location/forecasts/forecast|Forecast information   |  GET, PUT, DELETE  |     No      |
-|WeatherReport       |api/reports/, api/locations/location/reports/|Collection of reports  |     GET, POST      |     No      |
-|WeatherReportItem   |api/reports/report, api/locations/location/report|Report information     |    GET, DELETE     |     No      |
+|Locations           |api/locations/ |Collection of locations|     GET, POST      |     Yes      |
+|LocationItem        |api/locations/location|Location information   |  GET, PUT, DELETE  |     Yes      |
+|WeatherForecasts    |api/locations/location/forecasts/|Collection of forecasts|     GET, POST      |     Yes      |
+|WeatherForecastItem |api/locations/location/forecasts/forecast|Forecast information   |  GET, PUT, DELETE  |     Yes      |
+|WeatherReport       |api/locations/location/reports/|Collection of reports  |     GET, POST      |     Yes      |
+|WeatherReportItem   |api/locations/location/report|Report information     |    GET, DELETE     |     Yes      |
 ---
 
 ## Basic implementation
@@ -251,7 +251,12 @@ Explain your authentication scheme here. Describe the authentication requirement
 |:------: |:----------:|:----------------:|
 |||| 
 |Making basic API structure|Teemu|4h| 
-|Location resource implementation and tests|Teemu|8h| 
+|Location resource implementation and tests|Teemu|8h|
+|Making table of resources|Jaakko|2h| 
+|Project architecture modification|Jaakko|3h|
+|Forecast resourece implementation and tests|Jaakko|8h|
+|Init script fixes|Jaakko|1h|
+|Writing documentation|Jaakko|1h| 
 |||| 
 
 
