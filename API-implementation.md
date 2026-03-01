@@ -360,6 +360,7 @@ Explain your authentication scheme here. Describe the authentication requirement
 |||| 
 |Making basic API structure|Teemu|4h| 
 |Location resource implementation and tests|Teemu|10h|
+|Editing wiki|Teemu|2h|
 |Making table of resources|Jaakko|2h| 
 |Project architecture modification|Jaakko|3h|
 |Forecast resourece implementation and tests|Jaakko|8h|
