@@ -198,13 +198,14 @@ Write a short rationale of how URL converters are used, including your thoughts 
 </details>
 
 ---
+The API uses three converters.
 
 The implementations are in utils.py.
 
 The URL parameters are:
-* location
-* forecast
-* report
+* /locations/<location:location>
+* /forecasts/<forecast:forecast>
+* /reports/<report:report>
 
 Converters are used because they simplify the code in handlers, and as such, improve readability and correctness.
 
@@ -223,7 +224,91 @@ Write a short description of your JSON schemas, including key decision making fo
 
 ---
 
-:pencil2: *Write your text here*
+Two JSON schemas are implemented.
+The implementation is in models.py.
+
+Location schema:
+
+    def json_schema():
+        """Returns the JSON schema for the Location model."""
+        schema = {
+            "type": "object",
+            "required": [
+                "country",
+                "city",
+                "latitude",
+                "longitude",
+            ],
+        }
+        props = schema["properties"] = {}
+        props["country"] = {
+            "description": "Name of location (country)",
+            "type": "string",
+        }
+        props["city"] = {"description": "Name of location (city)", "type": "string"}
+        props["latitude"] = {
+            "description": "Geographic latitude",
+            "type": "number",
+            "minimum": -90,
+            "maximum": 90,
+        }
+        props["longitude"] = {
+            "description": "Geographic longitude",
+            "type": "number",
+            "minimum": -180,
+            "maximum": 180,
+        }
+
+ The WeatherReport schema handles both reports and forecasts, and as such, forecast_time is not a required property:
+
+    def json_schema():
+        """Returns the JSON schema for the WeatherReport model."""
+        schema = {
+            "type": "object",
+            "required": [
+                "report_time",
+                "temperature",
+                "humidity",
+                "wind_speed",
+                "cloud_cover",
+                "rain",
+                "fog",
+            ],
+        }
+        props = schema["properties"] = {}
+        props["report_time"] = {
+            "description": "The time the report was made",
+            "type": "string",
+            "format": "date-time",
+        }
+        props["forecast_time"] = {
+            "description": "The time the forecast is for (only for forecasts)",
+            "type": "string",
+            "format": "date-time",
+        }
+        props["temperature"] = {
+            "description": "Temperature in Celsius",
+            "type": "number",
+        }
+        props["humidity"] = {
+            "description": "Humidity percentage",
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 100,
+        }
+        props["wind_speed"] = {
+            "description": "Wind speed in m/s",
+            "type": "number",
+            "minimum": 0,
+        }
+        props["cloud_cover"] = {
+            "description": "Cloud cover percentage",
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 100,
+        }
+        props["rain"] = {"description": "Whether it is raining", "type": "boolean"}
+        props["fog"] = {"description": "Whether it is foggy", "type": "boolean"}
 
 ---
 
