@@ -61,7 +61,7 @@ A list of all resourcess. Each resource should include its URL, a short descript
 |WeatherForecasts    |api/locations/location/forecasts/|Collection of forecasts|     GET, POST      |     Yes      |
 |WeatherForecastItem |api/locations/location/forecasts/forecast|Forecast information   |  GET, PUT, DELETE  |     Yes      |
 |WeatherReport       |api/locations/location/reports/|Collection of reports  |     GET, POST      |     Yes      |
-|WeatherReportItem   |api/locations/location/report|Report information     |    GET, DELETE     |     Yes      |
+|WeatherReportItem   |api/locations/location/reports/report|Report information     |    GET, DELETE     |     Yes      |
 ---
 
 ## Basic implementation
@@ -135,7 +135,13 @@ In this section it is your responsibility that your API handles requests correct
 </details>
 
 ---
-:pencil2: *Most important part of this section is completing the implementation. Write down here a short reflection on which are the main errors you have solved thanks to the functional tests.*
+Writing tests helped to spot errors. With location, errors consisted mostly of wrongly implemented imports / circular imports.
+
+With forecasts there was a struggle with the datetime formats that was detected with the functional testing. At first the location parameter was missing from all the WeatherForecastItem methods.
+
+The test coverage:
+
+--ADD PICTURE OF TEST COVERAGE HERE--
 
 ---
 
@@ -154,7 +160,17 @@ Explain briefly how your API meets REST principles. Focus specially in presentin
 
 ---
 
-:pencil2: *Write your text here*
+Addressability: Each resource has a clearly defined URI. For example,
+
+/api/locations/<location_id>/reports/<report_id>/ 
+
+represents an individual weather report.
+
+Uniform interface: The API uses uniform HTTP methods to perform CRUD operations. Collections (such as WeatherForecasts) use GET and POST, items (such as WeatherForecastItem) use GET, PUT and DELETE. 
+
+Statelessness: The API does not use sessions, does not store client-specific state, and does not depend on previous requests. Every request contains all necessary data in the URL and JSON body.
+
+Connectedness: The API demonstrates connectedness through structured resource relationships and navigable URIs. Resources are hierarchically organized; for example, forecasts are nested under locations.
 
 ---
 
@@ -183,7 +199,14 @@ Write a short rationale of how URL converters are used, including your thoughts 
 
 ---
 
-:pencil2: *Write your text here*
+The implementations are in utils.py.
+
+The URL parameters are:
+* location
+* forecast
+* report
+
+Converters are used because they simplify the code in handlers, and as such, improve readability and correctness.
 
 ---
 
