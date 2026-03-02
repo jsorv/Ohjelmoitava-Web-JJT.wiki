@@ -350,7 +350,7 @@ Explain your authentication scheme here. Describe the authentication requirement
 
 ---
 
-:pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
+Jenna: I used ChatGPT. I had problems with date formats and AI provided a solution. (AI code marked in the code)
 
 ---
 
@@ -366,7 +366,9 @@ Explain your authentication scheme here. Describe the authentication requirement
 |Forecast resourece implementation and tests|Jaakko|8h|
 |Init script fixes|Jaakko|1h|
 |Writing documentation|Jaakko|1h| 
-|report.py and model.py start |Jenna|2h|
+|report.py and model.py start |Jenna|3h|
 |finishing report.py and model.py + test + writing|Jenna|5h|
+||||
+
 
 
