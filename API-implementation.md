@@ -366,6 +366,7 @@ Explain your authentication scheme here. Describe the authentication requirement
 |Forecast resourece implementation and tests|Jaakko|8h|
 |Init script fixes|Jaakko|1h|
 |Writing documentation|Jaakko|1h| 
-|||| 
+|report.py and model.py start |Jenna|2h|
+|finishing report.py and model.py + test + writing|Jenna|5h|
 
 
