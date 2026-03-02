@@ -141,7 +141,7 @@ With forecasts there was a struggle with the datetime formats that was detected 
 
 The test coverage:
 
---ADD PICTURE OF TEST COVERAGE HERE--
+<img width="883" height="512" alt="image" src="https://github.com/user-attachments/assets/1a860ae0-1b22-411c-b48b-daedcd3d50e9" />
 
 ---
 
