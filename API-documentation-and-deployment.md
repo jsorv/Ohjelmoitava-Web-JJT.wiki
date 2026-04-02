@@ -94,9 +94,7 @@ You must provide an architecture diagram of the system ready for production depl
 </details>
 
 ---
-
-:pencil2: *Add your diagram here*
-
+![alt text](Deployment_Arch.png)
 ---
 
 ### Tools description
@@ -115,7 +113,15 @@ List all components you are using and a description of the role and functionalit
 
 ---
 
-:pencil2: *Add your text here*
+The system is deployed inside a virtualized environment using VirtualBox. Any virtualization option would do, like VMware.
+
+Gunicorn executes the Python API application through the WSGI interface, managing multiple worker processes to handle concurrent requests.
+
+Incoming requests are first handled by Nginx, acting as a reverse proxy. Nginx forwards dynamic requests to the application server Gunicorn using HTTP. Another option could be Apache.
+
+Process supervision is handled by Supervisor, which ensures that both Gunicorn and ngrok remain running and are automatically restarted in case of failure. Alternatively a container based approach could be good using a container like Docker.
+
+The API is exposed to the internet via ngrok, which provides a public HTTPS endpoint. Many other options got this one. Configuring your own home network to port forward is one, but maybe not adviced. Using a cloudfare tunnel or cloud hosting with Azure or AWS could also be an option.
 
 ---
 
@@ -157,14 +163,14 @@ You must deploy the Wep API in environment similar to the one proposed in Exerci
 
 ---
 
-:pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
+ChatGPT was used for the architecture diagram. Although with multiple prompts it could not get the architecture right so the pictures ChatGPT were reoriented in paint to reflect the actual architecture.
 
 ---
 
 # Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
+|Research deployment|Jaakko|3h| 
+|Do the deployment|Jaakko|6h| 
+|Document the deployment|Jaakko|5h| 
 |||| 
