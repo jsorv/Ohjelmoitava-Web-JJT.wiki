@@ -67,9 +67,8 @@ For all resources you must cover:
 
 ---
 
-
-:pencil2: <em>Put the link to your API documentation here</em>
-
+Link to doc:
+https://github.com/jsorv/Ohjelmoitava-Web-JJT/blob/main/API/doc/weatherradar.yml
 
 ---
 
