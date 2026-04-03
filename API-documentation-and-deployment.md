@@ -169,6 +169,7 @@ ChatGPT was used for the architecture diagram. Although with multiple prompts it
 # Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
+|API documentation|Teemu|3h|
 |Research deployment|Jaakko|3h| 
 |Do the deployment|Jaakko|6h| 
 |Document the deployment|Jaakko|5h| 
