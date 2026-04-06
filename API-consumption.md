@@ -121,7 +121,7 @@ Draw the screen workflow of your client (show the possible screens that you can 
 
 ---
 
-:pencil2: *Add your diagrams here*
+-
 
 ## Client implementation
 
@@ -154,7 +154,7 @@ Draw the screen workflow of your client (show the possible screens that you can 
 
 ---
 
-:pencil2: *Implement your client and include a few screenshots of the final version of the client to show that meets the requirements*
+<img width="800" height="600" alt="client" src="https://github.com/user-attachments/assets/f76b9046-350d-485d-b60b-e9881a3df451" />
 
 ---
 
@@ -241,14 +241,14 @@ Provide a diagram that shows how the service communicates with other parts in th
 
 ---
 
-:pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
+Teemu: ChatGPT for the docstrings in client.py.
 
 ---
 
 # Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+|Client|Teemu|10h| 
 |||| 
 |||| 
 |||| 
