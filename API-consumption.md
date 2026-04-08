@@ -269,7 +269,7 @@ Teemu: ChatGPT for the docstrings in client.py.
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Client|Teemu|10h| 
-|||| 
+|Wiki|Teemu|4h| 
 |||| 
 |||| 
 |||| 
