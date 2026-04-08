@@ -59,7 +59,14 @@ You must provide a description of the application. You must clarify which are th
 </details>
 
 ---
-:pencil2: *Write here your application description*
+
+WeatherRadar
+
+A small weather application that allows users to view weather reports and forecasts for some predefined locations.
+
+The client interacts with all the API resources (locations, reports, forecasts).
+
+All HTTP methods are implemented in the code: (GET, POST, PUT, DELETE), but the client only uses GET endpoints to display weather data.
 
 ---
 
@@ -80,7 +87,8 @@ Provide a use case diagram of your application. For each case, specify which is 
 ---
 
 
-:pencil2: *Draw your diagram here including a discussion of use cases*
+<img width="350" height="450" alt="usecase" src="https://github.com/user-attachments/assets/aef9b68d-1d73-438e-aeaa-7a48343df0b4" />
+
 
 ---
 
@@ -101,7 +109,19 @@ Draw a diagram of the client layout. Students can use any software they want to 
 
 ---
 
-:pencil2: *Add your diagrams here*
+
+
+| Screen 1 | Screen 2 | Screen 3 | Screen 4 |
+|--------|--------|--------|--------|
+| <img width="400" height="300" alt="firstscreen" src="https://github.com/user-attachments/assets/f76b9046-350d-485d-b60b-e9881a3df451" /> | <img width="400" height="300" alt="secondscreen" src="https://github.com/user-attachments/assets/af6056ce-ced7-4ab5-b23e-8c8eb5c1e412" /> |<img width="200" height="300" alt="thirdscreen" src="https://github.com/user-attachments/assets/a696841e-e7a8-440d-b083-fe2a7ed845d9" />|<img width="200" height="300" alt="fourthscreen" src="https://github.com/user-attachments/assets/472ca920-d044-4d92-abe1-4523d141aaae" />|
+
+
+
+
+
+
+
+
 
 ---
 
@@ -121,7 +141,7 @@ Draw the screen workflow of your client (show the possible screens that you can 
 
 ---
 
--
+<img width="600" height="200" alt="client_diagram" src="https://github.com/user-attachments/assets/be9fc1f7-0073-401e-b571-8a4f904aee4b" />
 
 ## Client implementation
 
@@ -154,7 +174,7 @@ Draw the screen workflow of your client (show the possible screens that you can 
 
 ---
 
-<img width="800" height="600" alt="client" src="https://github.com/user-attachments/assets/f76b9046-350d-485d-b60b-e9881a3df451" />
+
 
 ---
 
