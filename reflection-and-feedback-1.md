@@ -47,7 +47,7 @@ You can get a maximum of 5 points after completing the Analysis and Reflection s
 
 
 
-:pencil2: *Write the name of the student that wrote this section*
+Jaakko Hietikko
 
 ---
 ## Future Work
@@ -65,9 +65,9 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 ---
 
+To improve the API I would implement a better way to identify resource items. Index identification proved problematic. It would be better to have the location and datetime combination act as the identifier for reports and forecasts, since there should always be only a single report or forecast for that combination. For the loacations the identifier should be the country and city combination. 
 
-
-:pencil2: *Write here your text*
+To improve the client ... 
 
 ---
 
@@ -87,7 +87,7 @@ Discuss in this section the things that you would have done differently if you s
 ---
 
 
-:pencil2: *Write here your text*
+I would probably try another option for the deployment, like the docker one. Similarly, it would be interesting to build this project with Django instead of flask.
 
 ---
 
@@ -108,7 +108,7 @@ Comment where you encountered the main difficulties while doing your project wor
 
 ---
 
-:pencil2: *Write here your text*
+The main difficulty was at the start. To plan the project and its parts without understanding it and them fully. I would say the database implementation was the easiest since it was very much straight forward and we did not run into big difficulties. Apart from the start, I would call the API implementation the hardest since that required a little more improvisation and had the biggest amount of work.
 
 ---
 
@@ -128,7 +128,7 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-:pencil2: *Write here your text*
+Honestly, this is one of the better courses out there. The only negative thing is the fact that it is long, feels like it takes for ever and gives only 5 credits. Fixing that would likely bring other issues though.
 
 ---
 
