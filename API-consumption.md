@@ -198,7 +198,13 @@ You must provide a description of the service. You must clarify which are the go
 
 ---
 
-:pencil2: *Write your description here*
+The auxiliary service is a separate background process that interacts with the Weather Radar API and provides processed data to the client. The service communicates with the API using HTTP requests to retrieve data, and with the client using a TCP socket interface to provide alert results. The service runs continuously and updates the alerts automatically without direct user interaction.
+
+The main goals:
+- Fetch location and forecast data from the API
+- Process that data
+- Generate weather alerts (e.g "Hot!", "Cold!")
+- Provide these alerts to the client.
 
 ---
 
@@ -218,7 +224,7 @@ Provide a diagram that shows how the service communicates with other parts in th
 
 ---
 
-:pencil2: *Put your diagram here*
+<img width="1059" height="257" alt="image" src="https://github.com/user-attachments/assets/61cbc9f9-5542-4122-a6e8-fcddc4495836" />
 
 ---
 ## Auxiliary service implementation
@@ -263,6 +269,8 @@ Provide a diagram that shows how the service communicates with other parts in th
 
 Teemu: ChatGPT for the docstrings in client.py.
 
+Jenna: ChatGPT with formatting the output to improve readability, and to help create unit tests.
+
 ---
 
 # Resources allocation
@@ -270,6 +278,6 @@ Teemu: ChatGPT for the docstrings in client.py.
 |:------: |:----------:|:----------------:|
 |Client|Teemu|11h| 
 |Wiki|Teemu|3h| 
-|||| 
-|||| 
+|auxiliary service|Jenna|8h| 
+|Wiki|Jenna|1,5h| 
 |||| 
