@@ -47,7 +47,7 @@ You can get a maximum of 5 points after completing the Analysis and Reflection s
 
 
 
-:pencil2: *Write the name of the student that wrote this section*
+Teemu Kulojärvi
 
 ---
 ## Future Work
@@ -65,9 +65,8 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 ---
 
+To improve the client, for example a GUI instead of a terminal could be better for user experience. The client itself is fairly small and not very good for actual use beyond a proof-of-concept, so expanding the client (for example numerous locations around the world) would be good. 
 
-
-:pencil2: *Write here your text*
 
 ---
 
@@ -86,8 +85,7 @@ Discuss in this section the things that you would have done differently if you s
 
 ---
 
-
-:pencil2: *Write here your text*
+Honestly, I cannot think of any major things about the API work that I would've done differently. Perhaps the client application could've been more complex? I decided to go with a small scope on purpose to make sure everything that is there, functions well, but I could have been more ambitious with it looking back.
 
 ---
 
@@ -108,7 +106,9 @@ Comment where you encountered the main difficulties while doing your project wor
 
 ---
 
-:pencil2: *Write here your text*
+Choosing the topic was somewhat difficult as we didn't really understand everything about the design at that time, that was important later (for example resources).
+
+The API implementation was the most demanding part of the project that I worked on, while the client application was the most fun part for me.
 
 ---
 
@@ -128,7 +128,7 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-:pencil2: *Write here your text*
+Exercises 3 and 4 ramped up difficulty suddenly and massively compared to exercises 1 and 2. I felt that completing exercises 1 and 2 helped me with both understanding and completing the equilevant project work deadlines. It was the opposite for exercises 3 and 4, where the exercises didn't help me at all and in fact were more difficult and stressful that working on the project.
 
 ---
 
