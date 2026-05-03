@@ -67,7 +67,7 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 To improve the API I would implement a better way to identify resource items. Index identification proved problematic. It would be better to have the location and datetime combination act as the identifier for reports and forecasts, since there should always be only a single report or forecast for that combination. For the loacations the identifier should be the country and city combination. 
 
-To improve the client ... 
+Due to work distribution, I was barely a part of the developing of the client and auxiliary services, so I have no improvement ideas for those
 
 ---
 
