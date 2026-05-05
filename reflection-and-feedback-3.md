@@ -47,7 +47,7 @@ You can get a maximum of 5 points after completing the Analysis and Reflection s
 
 
 
-:pencil2: *Write the name of the student that wrote this section*
+Jenna Sorvoja
 
 ---
 ## Future Work
@@ -65,9 +65,7 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 ---
 
-
-
-:pencil2: *Write here your text*
+Auxiliary Service voisi lähettää enemmän ja tarkempia alertteja. Esimerkiksi kertoa myös lämpötilan tai kosteuden. Projektin kansiosta tekisin myös helpommin lähestyttävämmän "ulkopuolisen" silmin. Projekteissa, kun useampi ihminen koodaa ja on omat tavat, saattaa tulla helposti "sekavan" näköistä. 
 
 ---
 
@@ -87,7 +85,7 @@ Discuss in this section the things that you would have done differently if you s
 ---
 
 
-:pencil2: *Write here your text*
+Hakemiston eri tavalla ja helpommin luettavamman. Auxiliary Servicen alertit eri tavalla kuten aijemmin mainitsin. Olisi voinut käyttää myös enemmän esimerkki dataa eri paikkojen säästä.
 
 ---
 
@@ -108,7 +106,7 @@ Comment where you encountered the main difficulties while doing your project wor
 
 ---
 
-:pencil2: *Write here your text*
+Työmäärän jakaminen oli ehkä vaikeinta itselleni. Työmäärää oli vaikea arvioida, jonka takia osa teki enemmän jossain tehtävässä ja jotku vähemmän. Ise projektissa haastavinta oli ehkä koko projektin rakenteen ymmärtäminen. Miksi jotain tehdään ja mitä siitä tapahtuu. Esimerkiksi APIn taulukot ja resurssit. Testien tekeminen oli myös hieman haastavaa.
 
 ---
 
@@ -128,7 +126,7 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-:pencil2: *Write here your text*
+Kurssilla tehtävät ovat olleet hyviä samalla kun tehnyt projektia. Saanut paljon apua projektiin. Auxiliary Serviceen olisi voinut olla enemmän esimerkkejä tai apuja. Arvionitikriteerit ja ohjeet ovat muuten ollut selkeitä ja hyviä.
 
 ---
 
