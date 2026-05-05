@@ -206,6 +206,10 @@ The main goals:
 - Generate weather alerts (e.g "Hot!", "Cold!")
 - Provide these alerts to the client.
 
+[Auxiliary service demo](https://drive.google.com/file/d/1ciJ-DlZVSDP9-YdKWv0wAI4lThWPnfCZ/view?usp=sharing)
+
+[Auxiliary service pytest demo](https://drive.google.com/file/d/1APMFPwoRpAwd9r1Fhp2SG6CJIxMjDUt2/view?usp=sharing)
+
 ---
 
 ### Functional requirements
